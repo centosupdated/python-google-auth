@@ -9,7 +9,7 @@
 %endif
 
 Name:       python-%{library}
-Version:    2.3.3
+Version:    2.6.0
 Release:    1%{?dist}
 Epoch:      1
 Summary:    Google Auth Python Library
@@ -60,6 +60,19 @@ Python client for the kubernetes API.
 %{python3_sitelib}/google_auth-%{version}*.pth
 
 %changelog
+* Tue Feb 01 2022 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.6.0-1
+- Update to 2.6.0 (#2048870)
+
+* Wed Jan 26 2022 Jason Montleon <jmontleo@redhat.com> - 1:2.5.0-1
+- Update to 2.5.0
+
+* Fri Jan 21 2022 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.4.0-1
+- Update to 2.4.0 (#2043482)
+
+* Wed Jan 12 2022 Benjamin A. Beasley <code@musicinmybrain.net> - 1:2.3.3-2
+- Apply upstream PR#937 (fix RHBZ#2037828); this simply loosens the version
+  specification to allow cachetools 5.x
+
 * Tue Nov 02 2021 Jason Montleon <jmontleo@redhat.com> - 1:2.3.3-1
 - Update to 2.3.3 (#2019277)
 
