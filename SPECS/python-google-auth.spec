@@ -9,11 +9,11 @@
 %endif
 
 Name:       python-%{library}
-Version:    2.17.3
+Version:    2.23.0
 Release:    1%{?dist}
 Epoch:      1
 Summary:    Google Auth Python Library
-License:    ASL 2.0
+License:    Apache-2.0
 URL:        https://github.com/googleapis/google-auth-library-python
 
 Source0:    https://github.com/googleapis/google-auth-library-python/archive/v%{version}.tar.gz
@@ -57,9 +57,38 @@ Python client for the kubernetes API.
 %{python3_sitelib}/google/auth
 %{python3_sitelib}/google/oauth2
 %{python3_sitelib}/google_auth-%{version}*.egg-info
-%{python3_sitelib}/google_auth-%{version}*.pth
 
 %changelog
+* Wed Sep 13 2023 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.23.0-1
+- Update to 2.23.0 (#2238835)
+
+* Fri Jul 21 2023 Fedora Release Engineering <releng@fedoraproject.org> - 1:2.22.0-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_39_Mass_Rebuild
+
+* Wed Jul 12 2023 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.22.0-1
+- Update to 2.22.0 (#2218188)
+
+* Tue Jun 27 2023 Python Maint <python-maint@redhat.com> - 1:2.21.0-2
+- Rebuilt for Python 3.12
+
+* Mon Jun 26 2023 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.21.0-1
+- Update to 2.21.0 (#2214891)
+
+* Tue Jun 13 2023 Python Maint <python-maint@redhat.com> - 1:2.19.1-3
+- Rebuilt for Python 3.12
+
+* Thu Jun 08 2023 Jan Friesse <jfriesse@redhat.com> - 1:2.19.1-2
+- migrated to SPDX license
+
+* Fri Jun 02 2023 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.19.1-1
+- Update to 2.19.1 (#2212001)
+
+* Fri May 26 2023 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.19.0-1
+- Update to 2.19.0 (#2208101)
+
+* Wed May 10 2023 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.18.0-1
+- Update to 2.18.0 (#2198978)
+
 * Wed Apr 12 2023 Jason Montleon <jmontleo@redhat.com> - 1:2.17.3-1
 - Update to 2.17.3
 
