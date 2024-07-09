@@ -9,7 +9,7 @@
 %endif
 
 Name:       python-%{library}
-Version:    2.29.0
+Version:    2.31.0
 Release:    1%{?dist}
 Epoch:      1
 Summary:    Google Auth Python Library
@@ -54,11 +54,24 @@ Python client for the kubernetes API.
 
 %files -n %{py3}-%{library}
 %license LICENSE
+%dir %{python3_sitelib}/google/
 %{python3_sitelib}/google/auth
 %{python3_sitelib}/google/oauth2
 %{python3_sitelib}/google_auth-%{version}*.egg-info
 
 %changelog
+* Wed Jul 03 2024 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.31.0-1
+- Update to 2.31.0 (#2295490)
+
+* Mon Jun 10 2024 Python Maint <python-maint@redhat.com> - 1:2.30.0-2
+- Rebuilt for Python 3.13
+
+* Fri Jun 07 2024 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.30.0-1
+- Update to 2.30.0 (#2290820)
+
+* Fri May 31 2024 Jason Montloon <jmontleo@redhat.com> - 1:2.29.0-2
+- Add directory to files (#2284084)
+
 * Sat Apr 13 2024 Jason Montloon <jmontleo@redhat.com> - 1:2.29.0-1
 - Update to 2.29.0 (#2270854)
 
