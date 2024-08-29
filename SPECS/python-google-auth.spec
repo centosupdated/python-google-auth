@@ -9,8 +9,8 @@
 %endif
 
 Name:       python-%{library}
-Version:    2.32.0
-Release:    2%{?dist}
+Version:    2.34.0
+Release:    1%{?dist}
 Epoch:      1
 Summary:    Google Auth Python Library
 License:    Apache-2.0
@@ -60,6 +60,12 @@ Python client for the kubernetes API.
 %{python3_sitelib}/google_auth-%{version}*.egg-info
 
 %changelog
+* Fri Aug 16 2024 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.34.0-1
+- Update to 2.34.0 (#2305283)
+
+* Wed Aug 07 2024 Fedora Release Monitoring <release-monitoring@fedoraproject.org> - 1:2.33.0-1
+- Update to 2.33.0 (#2303290)
+
 * Fri Jul 19 2024 Fedora Release Engineering <releng@fedoraproject.org> - 1:2.32.0-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_41_Mass_Rebuild
 
